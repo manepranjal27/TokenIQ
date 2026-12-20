@@ -722,7 +722,7 @@ if (isMainModule) {
     void handleApiRequest(req, res);
   });
 
-  server.listen(PORT, "127.0.0.1", () => {
+  server.listen(PORT, "0.0.0.0", () => {
     const status = getConfiguredAiStatus();
     const emailStatus = getConfiguredEmailTransportStatus();
     console.log(`TokenIQ backend listening on http://127.0.0.1:${PORT}`);
@@ -738,3 +738,4 @@ if (isMainModule) {
     );
   });
 }
+

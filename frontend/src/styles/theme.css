@@ -1,0 +1,48 @@
+:root {
+  /* TokenIQ Unified Brand Palette */
+  --bg-navy: #101c32;
+  --bg-navy-deep: #0b1426;
+  --bg-surface: #14223d;
+  --bg-surface-alt: #182a4a;
+  --bg-surface-glass: rgba(16, 28, 50, 0.78);
+
+  --brand-blue: #3478f6;
+  --brand-blue-hover: #2563eb;
+  --brand-cyan: #42d9e8;
+
+  --text-light: #eaf1fc;
+  --text-secondary: #aab8cc;
+  --text-muted: #7f91ad;
+
+  --border-subtle: rgba(170, 184, 204, 0.16);
+  --border-cyan: rgba(66, 217, 232, 0.28);
+  --border-strong: rgba(52, 120, 246, 0.45);
+  --border-focus: #42d9e8;
+
+  --input-bg: #0e192e;
+  --input-text: #eaf1fc;
+  --input-placeholder: #6c7e9b;
+
+  --status-success-bg: rgba(66, 217, 232, 0.12);
+  --status-success-border: rgba(66, 217, 232, 0.38);
+  --status-success-text: #6de8f3;
+
+  --status-warning-bg: rgba(251, 191, 36, 0.14);
+  --status-warning-text: #fcd34d;
+
+  --status-error-bg: rgba(248, 113, 113, 0.14);
+  --status-error-border: rgba(248, 113, 113, 0.42);
+  --status-error-text: #fca5a5;
+
+  --shadow-sm: 0 4px 16px rgba(5, 10, 22, 0.28);
+  --shadow-md: 0 12px 32px rgba(5, 10, 22, 0.38);
+  --shadow-lg: 0 22px 54px rgba(5, 10, 22, 0.52);
+
+  --font-sans: "Inter", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+    Roboto, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+
+  color-scheme: dark;
+  accent-color: var(--brand-blue);
+  scrollbar-color: rgba(52, 120, 246, 0.45) var(--bg-navy-deep);
+}
